@@ -1,0 +1,6 @@
+{
+  "name": "Grand Baccarat",
+  "description": "A luxury, offline-ready Baccarat card table simulation with standard third-card rules, 6/8-deck shoe shuffling, roadmaps, statistics, and round replay. Zero real money or wagering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
